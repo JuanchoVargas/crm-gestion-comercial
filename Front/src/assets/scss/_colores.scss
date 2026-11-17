@@ -1,0 +1,50 @@
+// Color principal aplicado a los componentes de Bootstrap que usa la aplicación.
+// Las variables vienen de _vars.scss.
+
+.btn-primary {
+	background-color: $main-color;
+	border-color: $main-color;
+	color: $main-color-oposite;
+
+	&:hover,
+	&:focus,
+	&:active,
+	&.active {
+		background-color: $main-color-600;
+		border-color: $main-color-600;
+		color: $main-color-oposite;
+	}
+}
+
+.bg-primary {
+	background-color: $main-color !important;
+}
+
+.text-primary {
+	color: $main-color !important;
+}
+
+.alert-primary {
+	background-color: $main-color-50;
+	border-color: $main-color-200;
+	color: $main-color-700;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+	background-color: $main-color;
+}
+
+.nav-tabs .nav-link.active {
+	color: $main-color;
+}
+
+.dropdown-menu .dropdown-item.active,
+.dropdown-menu .dropdown-item:active {
+	background-color: $main-color;
+}
+
+.form-control:focus {
+	border-color: $main-color-300;
+	box-shadow: 0 0 0 0.2rem rgba($main-color, 0.25);
+}

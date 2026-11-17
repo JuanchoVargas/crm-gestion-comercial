@@ -1,0 +1,55 @@
+# Configuración local con secretos: se parte de Api/appsettings.example.json
+Api/appsettings.json
+Api/appsettings.Development.json
+Api/Properties/launchSettings.json
+*.local
+.env.local
+.env.*.local
+
+# Resultados de compilación
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+TestResults/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs y temporales
+logs/
+*.log
+*.swp
+*.bk*
+*.*~
+.DS_Store
+Thumbs.db
+
+# Archivos que genera la aplicación en tiempo de ejecución
+Front/public/store/doc/
+Front/public/store/img/
+Front/public/store/cert/
+Front/public/store/rep/*.xlsx

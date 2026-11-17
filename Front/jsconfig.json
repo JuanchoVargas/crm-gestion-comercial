@@ -1,0 +1,18 @@
+{
+  "exclude": ["node_modules", "dist", "*_bk"],
+  "include": ["./src/**/*", "public/assets/js/**/*.js"],
+  "compilerOptions": {
+    "target": "es6",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@/*": ["./src/*"],
+      "components/*": [
+        "./src/components/*",
+        "./src/modules/*",
+        "./src/router/*",
+        "./src/store/*"
+      ]
+    }
+  }
+}
